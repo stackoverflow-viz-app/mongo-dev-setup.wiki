@@ -1,3 +1,10 @@
+## First connect to mongodb cli
+```
+> mongodb master ✗ mongo -u admin -p admin --authenticationDatabase admin
+
+> use project
+```
+
 ## Create Single Field Indexes 
 In our collection named stackoverflow that holds documents, we want to create an index based on one field
 
