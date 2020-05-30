@@ -1,5 +1,3 @@
-# CRUD operations
-
 ## Connect to mongodb cli
 ```
 > mongodb master ✗ mongo -u admin -p admin --authenticationDatabase admin
