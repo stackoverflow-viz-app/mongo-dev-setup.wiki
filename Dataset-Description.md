@@ -30,8 +30,7 @@
 | *ResumeUpdate* | Think back to the last time you updated your resumé, CV, or an online profile on a job site. What is the PRIMARY reason that you did so? | 
 | *CurrencySymbol* | Which currency do you use day-to-day? If your answer is complicated, please pick the one you're most comfortable estimating in. | 
 | *CurrencyDesc* | Which currency do you use day-to-day? If your answer is complicated, please pick the one you're most comfortable estimating in. | 
-| *CompTotal* | What is your current total compensation (salary, bonuses, and perks, before taxes and deductions), in `CurrencySymbol`? Please enter a whole number in the box below, without any punctuation. If you are paid hourly, please estimate an equivalent weekly, monthly, or yearly salary. If you prefer not to answer, please leave the box empty."
-CompFreq,"Is that compensation weekly, monthly, or yearly? | 
+| *CompTotal* | What is your current total compensation (salary, bonuses, and perks, before taxes and deductions), in `CurrencySymbol`? Please enter a whole number in the box below, without any punctuation. If you are paid hourly, please estimate an equivalent weekly, monthly, or yearly salary. If you prefer not to answer, please leave the box empty."| 
 | *CompFreq* | Is that compensation weekly, monthly, or yearly?  | 
 | *ConvertedComp* | Salary converted to annual USD salaries using the exchange rate on 2019-02-01, assuming 12 working months and 50 working weeks. | 
 | *WorkWeekHrs* | On average, how many hours per week do you work? | 
