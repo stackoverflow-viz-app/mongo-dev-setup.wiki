@@ -47,8 +47,42 @@ In the below list you can find the distinct values of dataset's fields. Stack ov
 | *PurchaseWhat* |   | 
 | *LanguageWorkedWith* |   | 
 | *LanguageDesireNextYear* |   | 
-| *LanguageDesireNextYear* |   | 
-| *LanguageDesireNextYear* |   | 
-
-
-
+| *DatabaseWorkedWith* |   | 
+| *DatabaseDesireNextYear* |   | 
+| *PlatformWorkedWith* |   | 
+| *PlatformDesireNextYear* |   | 
+| *WebFrameWorkedWith* |   | 
+| *WebFrameDesireNextYear* |   | 
+| *MiscTechWorkedWith* |   | 
+| *MiscTechDesireNextYear* |   | 
+| *DevEnviron* |   | 
+| *OpSys* |   | 
+| *Containers* |   | 
+| *BlockchainOrg* |   | 
+| *BlockchainIs* |   | 
+| *BetterLife* |   | 
+| *ITperson* |   | 
+| *OffOn* |   | 
+| *SocialMedia* |   | 
+| *Extraversion* |   | 
+| *ScreenName* |   | 
+| *SOVisit1st* |   | 
+| *SOVisitFreq* |   | 
+| *SOVisitTo* |   | 
+| *SOFindAnswer* |   | 
+| *SOTimeSaved* |   | 
+| *SOHowMuchTime* |   | 
+| *SOAccount* |   | 
+| *SOPartFreq* |   | 
+| *SOJobs* |   | 
+| *EntTeams* |   | 
+| *SOComm* |   | 
+| *SONewContent* |   | 
+| *Age* |   | 
+| *Gender* |   | 
+| *Trans* |   | 
+| *Sexuality* |   | 
+| *Ethnicity* |   | 
+| *Dependents* |   | 
+| *SurveyLength* |   | 
+| *SurveyEase* |   |
