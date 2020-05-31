@@ -80,9 +80,9 @@ In the below list you can find the distinct values of dataset's fields. Stack ov
 | *SONewContent* | Text Value  | 
 | *Age* | Numerical Value  | 
 | *Gender* |  "Man",  "Man;Non-binary, genderqueer, or gender non-conforming",	"NA", 	"Non-binary, genderqueer, or gender non-conforming", 	"Woman",	"Woman;Man",	"Woman;Man;Non-binary, genderqueer, or gender non-conforming",	"Woman;Non-binary, genderqueer, or gender non-conforming" | 
-| *Trans* |   | 
-| *Sexuality* |   | 
-| *Ethnicity* |   | 
-| *Dependents* |   | 
-| *SurveyLength* |   | 
-| *SurveyEase* |   |
+| *Trans* | "NA", "No", "Yes"  | 
+| *Sexuality* | "Bisexual",	"Bisexual;Gay or Lesbian",	"Bisexual;Gay or Lesbian;Straight / Heterosexual",	"Bisexual;Straight / Heterosexual",	"Gay or Lesbian",	"Gay or Lesbian;Straight / Heterosexual",	"NA",	"Straight / Heterosexual"  | 
+| *Ethnicity* | Racial Value  i.e "Black or of African descent;East Asian;Hispanic or Latino/Latina;Middle Eastern;South Asian;White or of European descent;Biracial;Multiracial"| 
+| *Dependents* |  "NA", "No", "Yes" | 
+| *SurveyLength* |  "Appropriate in length", "NA", "Too long", "Too short" | 
+| *SurveyEase* | "Difficult", "Easy", "NA", "Neither easy nor difficult"  |
