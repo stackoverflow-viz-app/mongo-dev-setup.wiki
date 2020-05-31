@@ -1,8 +1,8 @@
 Welcome to the mongo-dev-setup wiki!
 
 ## Dataset
-* [Dataset values](Dataset-distinct-values)
 * [Dataset-Description](Dataset-Description)
+* [Dataset values](Dataset-distinct-values)
 
 ## Mongo 
 * [CRUD Operations](CRUD-Operations)
