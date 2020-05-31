@@ -1,6 +1,6 @@
 ## Description of Dataset
 
-*Field* | `Distinct Values` 
+*Field* | `Description` 
 | --- | ---                                |
 | *MainBranch* | Which of the following options best describes you today? Here, by ""developer"" we mean ""someone who writes code."""|
 | *Hobbyist* | Do you code as a hobby?|
